@@ -23,10 +23,10 @@
 <h2>Stack Tecnológico</h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,cs,dotnet,php,laravel,postgres,git&theme=dark" alt="Backend y Datos" />
+  <img src="https://skillicons.dev/icons?i=python,django,cs,dotnet,php,laravel,postgres,mysql&theme=dark" alt="Backend y Datos" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,sklearn,threejs,tailwind,github&theme=dark" alt="Frontend, IA y 3D" />
+  <img src="https://skillicons.dev/icons?i=react,vue,ts,js,vite,sklearn,threejs,tailwind&theme=dark" alt="Frontend, IA y 3D" />
 </p>
 
 <br />
@@ -98,10 +98,11 @@
     </td>
     <td width="50%" align="center">
       <h3>JyT_Estudio</h3>
-      <p>Plataforma web orientada a publicación y búsqueda de empleos.</p>
+      <p>Plataforma web para estudio contable conectada con la SUNAT para gestión y automatización contable.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Empleos-f59e0b?style=flat-square" />
+        <img src="https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/SUNAT-0284c7?style=flat-square" />
       </p>
       <a href="https://github.com/marxcuadros24-png/JyT_Estudio">
         <img src="https://img.shields.io/badge/Ver_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
