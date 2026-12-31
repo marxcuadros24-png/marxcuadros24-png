@@ -393,7 +393,7 @@
     <text x="40" y="28" class="hud-title">MOTO COMMITS // marxcuadros24-png</text>
 
     <rect x="684" y="12" width="180" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-    <text x="696" y="28" class="hud-sub">378 COMMITS • LIVE</text>
+    <text x="696" y="28" class="hud-sub">379 COMMITS • LIVE</text>
 
     <g id="commit-grid">
     <rect x="46" y="87" width="11" height="11" rx="2.5" fill="#161b22" class="commit-empty"  />
