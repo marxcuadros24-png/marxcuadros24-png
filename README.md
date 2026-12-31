@@ -5,7 +5,7 @@
 
 <!-- CONTACTO: LINKEDIN + GMAIL + GITHUB + VISITAS -->
 <p>
-  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/marx-laurof-cuadros-flores-893917388/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:marxcuadros24@gmail.com">
@@ -112,6 +112,12 @@
 
 <br />
 
+<!-- JUEGO ANIMADO: MOTO SALTANDO POR MIS COMMITS -->
+<h2>Moto Commits</h2>
+
+<p>
+  <img width="100%" src="./moto-commits.svg" alt="Moto saltando por mis commits" />
+</p>
 
 <!-- FOOTER GRÁFICO -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:0284c7,100:ea580c&height=110&section=footer" alt="Footer" />
