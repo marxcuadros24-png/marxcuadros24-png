@@ -5,7 +5,7 @@
 
 <!-- CONTACTO: LINKEDIN + GMAIL + VISITAS -->
 <p>
-  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/marx-laurof-cuadros-flores-893917388/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:marxcuadros24@gmail.com">
