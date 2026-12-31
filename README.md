@@ -112,21 +112,6 @@
 
 <br />
 
-<!-- ESTADÍSTICAS GRÁFICAS (VERIFICADAS EN VIVO) -->
-<h2>Actividad en GitHub</h2>
-
-<p>
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=marxcuadros24-png&show_icons=true&locale=es&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=f97316&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=marxcuadros24-png&layout=compact&locale=es&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=e2e8f0" alt="Lenguajes más usados" />
-</p>
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=marxcuadros24-png&locale=es&background=0d1117&border=1e293b&ring=f97316&fire=f97316&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="Racha GitHub" />
-</p>
-
-<p>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=marxcuadros24-png&bg_color=0d1117&color=e2e8f0&line=38bdf8&point=f97316&area=true&area_color=0284c7&custom_title=Gr%C3%A1fico%20de%20Contribuciones" alt="Actividad" />
-</p>
 
 <!-- FOOTER GRÁFICO -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:0284c7,100:ea580c&height=110&section=footer" alt="Footer" />
