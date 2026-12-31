@@ -1,0 +1,1488 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Fuegos artificiales de Año Nuevo 2027 generados con los commits de marxcuadros24-png">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="55%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="goldText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="horizonGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="fwGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="316" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .hud-title {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 800;
+      fill: #fde047;
+      letter-spacing: 1.3px;
+    }
+    .hud-sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 800;
+      fill: #38bdf8;
+    }
+    .hud-muted {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      fill: #94a3b8;
+    }
+    .year-banner {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: 6px;
+      fill: url(#goldText);
+      opacity: 0.16;
+      animation: yearPulse 4.2s ease-in-out infinite;
+    }
+    @keyframes yearPulse {
+      0%, 100% { opacity: 0.13; }
+      50% { opacity: 0.28; }
+    }
+    .star {
+      animation: twinkle 3.2s ease-in-out infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.92; }
+    }
+    .commit-empty {
+      opacity: 0.42;
+    }
+    .commit-glow {
+      opacity: 0.88;
+    }
+    .commit-ignite {
+      opacity: 0.86;
+      animation-name: cellIgnite;
+      animation-timing-function: ease-out;
+      animation-iteration-count: infinite;
+    }
+    @keyframes cellIgnite {
+      0%, 6% { filter: brightness(2.2) drop-shadow(0 0 6px #fde047); opacity: 1; }
+      18%, 100% { filter: none; opacity: 0.84; }
+    }
+    .rocket-0 {
+      animation: rocketUp-0 4.60s ease-out 0.00s infinite;
+    }
+    @keyframes rocketUp-0 {
+      0% { transform: translate(0px, 58.8px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-0 {
+      transform-origin: 90.6px 123.7px;
+      animation: burstPop-0 4.60s cubic-bezier(0.16, 1, 0.3, 1) 0.00s infinite;
+    }
+    @keyframes burstPop-0 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-0 {
+      transform-origin: 90.6px 123.7px;
+      animation: ringExpand-0 4.60s ease-out 0.00s infinite;
+    }
+    @keyframes ringExpand-0 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-1 {
+      animation: rocketUp-1 5.15s ease-out 0.48s infinite;
+    }
+    @keyframes rocketUp-1 {
+      0% { transform: translate(0px, 66.9px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-1 {
+      transform-origin: 125.4px 115.6px;
+      animation: burstPop-1 5.15s cubic-bezier(0.16, 1, 0.3, 1) 0.48s infinite;
+    }
+    @keyframes burstPop-1 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-1 {
+      transform-origin: 125.4px 115.6px;
+      animation: ringExpand-1 5.15s ease-out 0.48s infinite;
+    }
+    @keyframes ringExpand-1 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-2 {
+      animation: rocketUp-2 5.70s ease-out 0.96s infinite;
+    }
+    @keyframes rocketUp-2 {
+      0% { transform: translate(0px, 87.9px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-2 {
+      transform-origin: 214.0px 94.6px;
+      animation: burstPop-2 5.70s cubic-bezier(0.16, 1, 0.3, 1) 0.96s infinite;
+    }
+    @keyframes burstPop-2 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-2 {
+      transform-origin: 214.0px 94.6px;
+      animation: ringExpand-2 5.70s ease-out 0.96s infinite;
+    }
+    @keyframes ringExpand-2 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-3 {
+      animation: rocketUp-3 6.25s ease-out 1.44s infinite;
+    }
+    @keyframes rocketUp-3 {
+      0% { transform: translate(0px, 71.7px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-3 {
+      transform-origin: 224.8px 110.8px;
+      animation: burstPop-3 6.25s cubic-bezier(0.16, 1, 0.3, 1) 1.44s infinite;
+    }
+    @keyframes burstPop-3 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-3 {
+      transform-origin: 224.8px 110.8px;
+      animation: ringExpand-3 6.25s ease-out 1.44s infinite;
+    }
+    @keyframes ringExpand-3 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-4 {
+      animation: rocketUp-4 4.60s ease-out 1.92s infinite;
+    }
+    @keyframes rocketUp-4 {
+      0% { transform: translate(0px, 66.9px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-4 {
+      transform-origin: 367.0px 115.6px;
+      animation: burstPop-4 4.60s cubic-bezier(0.16, 1, 0.3, 1) 1.92s infinite;
+    }
+    @keyframes burstPop-4 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-4 {
+      transform-origin: 367.0px 115.6px;
+      animation: ringExpand-4 4.60s ease-out 1.92s infinite;
+    }
+    @keyframes ringExpand-4 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-5 {
+      animation: rocketUp-5 5.15s ease-out 2.40s infinite;
+    }
+    @keyframes rocketUp-5 {
+      0% { transform: translate(0px, 109.5px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-5 {
+      transform-origin: 562.9px 73.0px;
+      animation: burstPop-5 5.15s cubic-bezier(0.16, 1, 0.3, 1) 2.40s infinite;
+    }
+    @keyframes burstPop-5 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-5 {
+      transform-origin: 562.9px 73.0px;
+      animation: ringExpand-5 5.15s ease-out 2.40s infinite;
+    }
+    @keyframes ringExpand-5 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-6 {
+      animation: rocketUp-6 5.70s ease-out 2.88s infinite;
+    }
+    @keyframes rocketUp-6 {
+      0% { transform: translate(0px, 89.0px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-6 {
+      transform-origin: 573.7px 93.5px;
+      animation: burstPop-6 5.70s cubic-bezier(0.16, 1, 0.3, 1) 2.88s infinite;
+    }
+    @keyframes burstPop-6 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-6 {
+      transform-origin: 573.7px 93.5px;
+      animation: ringExpand-6 5.70s ease-out 2.88s infinite;
+    }
+    @keyframes ringExpand-6 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-7 {
+      animation: rocketUp-7 6.25s ease-out 3.36s infinite;
+    }
+    @keyframes rocketUp-7 {
+      0% { transform: translate(0px, 114.3px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-7 {
+      transform-origin: 608.5px 68.2px;
+      animation: burstPop-7 6.25s cubic-bezier(0.16, 1, 0.3, 1) 3.36s infinite;
+    }
+    @keyframes burstPop-7 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-7 {
+      transform-origin: 608.5px 68.2px;
+      animation: ringExpand-7 6.25s ease-out 3.36s infinite;
+    }
+    @keyframes ringExpand-7 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-8 {
+      animation: rocketUp-8 4.60s ease-out 3.84s infinite;
+    }
+    @keyframes rocketUp-8 {
+      0% { transform: translate(0px, 109.5px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-8 {
+      transform-origin: 643.4px 73.0px;
+      animation: burstPop-8 4.60s cubic-bezier(0.16, 1, 0.3, 1) 3.84s infinite;
+    }
+    @keyframes burstPop-8 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-8 {
+      transform-origin: 643.4px 73.0px;
+      animation: ringExpand-8 4.60s ease-out 3.84s infinite;
+    }
+    @keyframes ringExpand-8 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-9 {
+      animation: rocketUp-9 5.15s ease-out 4.32s infinite;
+    }
+    @keyframes rocketUp-9 {
+      0% { transform: translate(0px, 89.0px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-9 {
+      transform-origin: 654.2px 93.5px;
+      animation: burstPop-9 5.15s cubic-bezier(0.16, 1, 0.3, 1) 4.32s infinite;
+    }
+    @keyframes burstPop-9 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-9 {
+      transform-origin: 654.2px 93.5px;
+      animation: ringExpand-9 5.15s ease-out 4.32s infinite;
+    }
+    @keyframes ringExpand-9 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-10 {
+      animation: rocketUp-10 5.70s ease-out 4.80s infinite;
+    }
+    @keyframes rocketUp-10 {
+      0% { transform: translate(0px, 118.6px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-10 {
+      transform-origin: 689.0px 63.9px;
+      animation: burstPop-10 5.70s cubic-bezier(0.16, 1, 0.3, 1) 4.80s infinite;
+    }
+    @keyframes burstPop-10 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-10 {
+      transform-origin: 689.0px 63.9px;
+      animation: ringExpand-10 5.70s ease-out 4.80s infinite;
+    }
+    @keyframes ringExpand-10 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-11 {
+      animation: rocketUp-11 6.25s ease-out 5.28s infinite;
+    }
+    @keyframes rocketUp-11 {
+      0% { transform: translate(0px, 96.5px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-11 {
+      transform-origin: 723.9px 86.0px;
+      animation: burstPop-11 6.25s cubic-bezier(0.16, 1, 0.3, 1) 5.28s infinite;
+    }
+    @keyframes burstPop-11 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-11 {
+      transform-origin: 723.9px 86.0px;
+      animation: ringExpand-11 6.25s ease-out 5.28s infinite;
+    }
+    @keyframes ringExpand-11 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-12 {
+      animation: rocketUp-12 4.60s ease-out 1.16s infinite;
+    }
+    @keyframes rocketUp-12 {
+      0% { transform: translate(0px, 97.6px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-12 {
+      transform-origin: 734.7px 84.9px;
+      animation: burstPop-12 4.60s cubic-bezier(0.16, 1, 0.3, 1) 1.16s infinite;
+    }
+    @keyframes burstPop-12 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-12 {
+      transform-origin: 734.7px 84.9px;
+      animation: ringExpand-12 4.60s ease-out 1.16s infinite;
+    }
+    @keyframes ringExpand-12 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-13 {
+      animation: rocketUp-13 5.15s ease-out 1.09s infinite;
+    }
+    @keyframes rocketUp-13 {
+      0% { transform: translate(0px, 75.5px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-13 {
+      transform-origin: 769.6px 107.0px;
+      animation: burstPop-13 5.15s cubic-bezier(0.16, 1, 0.3, 1) 1.09s infinite;
+    }
+    @keyframes burstPop-13 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-13 {
+      transform-origin: 769.6px 107.0px;
+      animation: ringExpand-13 5.15s ease-out 1.09s infinite;
+    }
+    @keyframes ringExpand-13 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+    .rocket-14 {
+      animation: rocketUp-14 5.70s ease-out 1.02s infinite;
+    }
+    @keyframes rocketUp-14 {
+      0% { transform: translate(0px, 83.6px); opacity: 0; }
+      4% { opacity: 1; }
+      24% { transform: translate(0px, 0px); opacity: 1; }
+      28%, 100% { transform: translate(0px, -6px); opacity: 0; }
+    }
+    .burst-14 {
+      transform-origin: 842.0px 98.9px;
+      animation: burstPop-14 5.70s cubic-bezier(0.16, 1, 0.3, 1) 1.02s infinite;
+    }
+    @keyframes burstPop-14 {
+      0%, 23% { transform: scale(0.05) translateY(0px); opacity: 0; }
+      27% { transform: scale(0.35) translateY(0px); opacity: 1; }
+      52% { transform: scale(1.0) translateY(4px); opacity: 1; }
+      78% { transform: scale(1.18) translateY(15px); opacity: 0.35; }
+      90%, 100% { transform: scale(1.25) translateY(20px); opacity: 0; }
+    }
+    .ring-14 {
+      transform-origin: 842.0px 98.9px;
+      animation: ringExpand-14 5.70s ease-out 1.02s infinite;
+    }
+    @keyframes ringExpand-14 {
+      0%, 23% { transform: scale(0.08); opacity: 0; }
+      28% { transform: scale(0.45); opacity: 0.95; }
+      55% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+  </style>
+
+  <!-- Marco exterior -->
+  <rect x="1" y="1" width="898" height="318" rx="14" fill="url(#nightSky)" stroke="#1e293b" stroke-width="1.5" />
+
+  <g clip-path="url(#cardClip)">
+    <!-- Estrellas nocturnas -->
+    <circle cx="41" cy="33" r="0.9" fill="#fef08a" class="star" style="animation-delay: 0.00s;" />
+    <circle cx="130" cy="80" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 0.31s;" />
+    <circle cx="219" cy="127" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 0.62s;" />
+    <circle cx="308" cy="29" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 0.93s;" />
+    <circle cx="397" cy="76" r="1.4" fill="#fef08a" class="star" style="animation-delay: 1.24s;" />
+    <circle cx="486" cy="123" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 1.55s;" />
+    <circle cx="575" cy="25" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 1.86s;" />
+    <circle cx="664" cy="72" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 2.17s;" />
+    <circle cx="753" cy="119" r="1.9" fill="#fef08a" class="star" style="animation-delay: 2.48s;" />
+    <circle cx="842" cy="21" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 2.79s;" />
+    <circle cx="67" cy="68" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 3.10s;" />
+    <circle cx="156" cy="115" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 3.41s;" />
+    <circle cx="245" cy="162" r="0.9" fill="#fef08a" class="star" style="animation-delay: 0.22s;" />
+    <circle cx="334" cy="64" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 0.53s;" />
+    <circle cx="423" cy="111" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 0.84s;" />
+    <circle cx="512" cy="158" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 1.15s;" />
+    <circle cx="601" cy="60" r="1.4" fill="#fef08a" class="star" style="animation-delay: 1.46s;" />
+    <circle cx="690" cy="107" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 1.77s;" />
+    <circle cx="779" cy="154" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 2.08s;" />
+    <circle cx="868" cy="56" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 2.39s;" />
+    <circle cx="93" cy="103" r="1.9" fill="#fef08a" class="star" style="animation-delay: 2.70s;" />
+    <circle cx="182" cy="150" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 3.01s;" />
+    <circle cx="271" cy="52" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 3.32s;" />
+    <circle cx="360" cy="99" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 0.13s;" />
+    <circle cx="449" cy="146" r="0.9" fill="#fef08a" class="star" style="animation-delay: 0.44s;" />
+    <circle cx="538" cy="48" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 0.75s;" />
+    <circle cx="627" cy="95" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 1.06s;" />
+    <circle cx="716" cy="142" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 1.37s;" />
+    <circle cx="805" cy="44" r="1.4" fill="#fef08a" class="star" style="animation-delay: 1.68s;" />
+    <circle cx="30" cy="91" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 1.99s;" />
+    <circle cx="119" cy="138" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 2.30s;" />
+    <circle cx="208" cy="40" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 2.61s;" />
+    <circle cx="297" cy="87" r="1.9" fill="#fef08a" class="star" style="animation-delay: 2.92s;" />
+    <circle cx="386" cy="134" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 3.23s;" />
+    <circle cx="475" cy="36" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 0.04s;" />
+    <circle cx="564" cy="83" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 0.35s;" />
+    <circle cx="653" cy="130" r="0.9" fill="#fef08a" class="star" style="animation-delay: 0.66s;" />
+    <circle cx="742" cy="32" r="1.4" fill="#bae6fd" class="star" style="animation-delay: 0.97s;" />
+    <circle cx="831" cy="79" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 1.28s;" />
+    <circle cx="56" cy="126" r="0.9" fill="#bae6fd" class="star" style="animation-delay: 1.59s;" />
+    <circle cx="145" cy="28" r="1.4" fill="#fef08a" class="star" style="animation-delay: 1.90s;" />
+    <circle cx="234" cy="75" r="1.9" fill="#bae6fd" class="star" style="animation-delay: 2.21s;" />
+
+    <!-- Destello central de Año Nuevo -->
+    <text x="450.0" y="114" text-anchor="middle" class="year-banner">FELIZ 2027</text>
+
+    <!-- Silueta andina / horizonte nocturno -->
+    <path d="M 0 185 L 110 144 L 210 168 L 345 132 L 470 165 L 605 128 L 745 162 L 900 138 L 900 320 L 0 320 Z"
+          fill="#0f172a" opacity="0.65" />
+    <rect x="0" y="172" width="900" height="32" fill="url(#horizonGlow)" />
+
+    <!-- Fuegos artificiales detonados por cada semana activa de commits -->
+    <g id="fireworks-layer">
+    <g id="fw-0">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-0">
+        <line x1="90.6" y1="123.7" x2="90.6" y2="145.7" stroke="#fef08a" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="90.6" cy="123.7" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="90.6" cy="123.7" r="24.5" fill="none" stroke="#fef08a" stroke-width="1.6" stroke-dasharray="4 6" class="ring-0" />
+      <!-- Explosión de chispas -->
+      <g class="burst-0" filter="url(#fwGlow)">
+        <circle cx="90.6" cy="123.7" r="4.8" fill="#fef08a" opacity="0.9" />
+        <line x1="96.9" y1="123.7" x2="119.4" y2="123.7" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="119.4" cy="123.7" r="2.3" fill="#fef08a" />
+        <line x1="95.7" y1="127.4" x2="113.9" y2="140.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="113.9" cy="140.6" r="2.3" fill="#fef08a" />
+        <line x1="92.6" y1="129.7" x2="99.5" y2="151.1" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="99.5" cy="151.1" r="2.3" fill="#fef08a" />
+        <line x1="88.6" y1="129.7" x2="81.7" y2="151.1" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="81.7" cy="151.1" r="2.3" fill="#fef08a" />
+        <line x1="85.5" y1="127.4" x2="67.3" y2="140.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="67.3" cy="140.6" r="2.3" fill="#fef08a" />
+        <line x1="84.3" y1="123.7" x2="61.8" y2="123.7" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="61.8" cy="123.7" r="2.3" fill="#fef08a" />
+        <line x1="85.5" y1="120.0" x2="67.3" y2="106.8" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="67.3" cy="106.8" r="2.3" fill="#fef08a" />
+        <line x1="88.6" y1="117.7" x2="81.7" y2="96.3" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="81.7" cy="96.3" r="2.3" fill="#fef08a" />
+        <line x1="92.6" y1="117.7" x2="99.5" y2="96.3" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="99.5" cy="96.3" r="2.3" fill="#fef08a" />
+        <line x1="95.7" y1="120.0" x2="113.9" y2="106.8" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="113.9" cy="106.8" r="2.3" fill="#fef08a" />
+      </g>
+    </g>
+    <g id="fw-1">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-1">
+        <line x1="125.4" y1="115.6" x2="125.4" y2="137.6" stroke="#bae6fd" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="125.4" cy="115.6" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="125.4" cy="115.6" r="24.5" fill="none" stroke="#bae6fd" stroke-width="1.6" stroke-dasharray="4 6" class="ring-1" />
+      <!-- Explosión de chispas -->
+      <g class="burst-1" filter="url(#fwGlow)">
+        <circle cx="125.4" cy="115.6" r="4.8" fill="#bae6fd" opacity="0.9" />
+        <line x1="131.8" y1="115.6" x2="154.2" y2="115.6" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="154.2" cy="115.6" r="2.3" fill="#bae6fd" />
+        <line x1="130.6" y1="119.3" x2="148.7" y2="132.5" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="148.7" cy="132.5" r="2.3" fill="#bae6fd" />
+        <line x1="127.4" y1="121.6" x2="134.3" y2="143.0" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="134.3" cy="143.0" r="2.3" fill="#bae6fd" />
+        <line x1="123.5" y1="121.6" x2="116.5" y2="143.0" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="116.5" cy="143.0" r="2.3" fill="#bae6fd" />
+        <line x1="120.3" y1="119.3" x2="102.2" y2="132.5" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="102.2" cy="132.5" r="2.3" fill="#bae6fd" />
+        <line x1="119.1" y1="115.6" x2="96.7" y2="115.6" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="96.7" cy="115.6" r="2.3" fill="#bae6fd" />
+        <line x1="120.3" y1="111.9" x2="102.2" y2="98.7" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="102.2" cy="98.7" r="2.3" fill="#bae6fd" />
+        <line x1="123.5" y1="109.6" x2="116.5" y2="88.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="116.5" cy="88.2" r="2.3" fill="#bae6fd" />
+        <line x1="127.4" y1="109.6" x2="134.3" y2="88.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="134.3" cy="88.2" r="2.3" fill="#bae6fd" />
+        <line x1="130.6" y1="111.9" x2="148.7" y2="98.7" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="148.7" cy="98.7" r="2.3" fill="#bae6fd" />
+      </g>
+    </g>
+    <g id="fw-2">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-2">
+        <line x1="214.0" y1="94.6" x2="214.0" y2="116.6" stroke="#fbcfe8" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="214.0" cy="94.6" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="214.0" cy="94.6" r="31.5" fill="none" stroke="#fbcfe8" stroke-width="1.6" stroke-dasharray="4 6" class="ring-2" />
+      <!-- Explosión de chispas -->
+      <g class="burst-2" filter="url(#fwGlow)">
+        <circle cx="214.0" cy="94.6" r="5.6" fill="#fbcfe8" opacity="0.9" />
+        <line x1="222.1" y1="94.6" x2="251.0" y2="94.6" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="251.0" cy="94.6" r="2.3" fill="#fbcfe8" />
+        <line x1="221.0" y1="98.6" x2="246.1" y2="113.1" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="246.1" cy="113.1" r="2.3" fill="#fbcfe8" />
+        <line x1="218.0" y1="101.6" x2="232.5" y2="126.7" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="232.5" cy="126.7" r="2.3" fill="#fbcfe8" />
+        <line x1="214.0" y1="102.7" x2="214.0" y2="131.6" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="214.0" cy="131.6" r="2.3" fill="#fbcfe8" />
+        <line x1="209.9" y1="101.6" x2="195.4" y2="126.7" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="195.4" cy="126.7" r="2.3" fill="#fbcfe8" />
+        <line x1="206.9" y1="98.6" x2="181.8" y2="113.1" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="181.8" cy="113.1" r="2.3" fill="#fbcfe8" />
+        <line x1="205.8" y1="94.6" x2="176.9" y2="94.6" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="176.9" cy="94.6" r="2.3" fill="#fbcfe8" />
+        <line x1="206.9" y1="90.5" x2="181.8" y2="76.0" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="181.8" cy="76.0" r="2.3" fill="#fbcfe8" />
+        <line x1="209.9" y1="87.5" x2="195.4" y2="62.5" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="195.4" cy="62.5" r="2.3" fill="#fbcfe8" />
+        <line x1="214.0" y1="86.4" x2="214.0" y2="57.5" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="214.0" cy="57.5" r="2.3" fill="#fbcfe8" />
+        <line x1="218.0" y1="87.5" x2="232.5" y2="62.5" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="232.5" cy="62.5" r="2.3" fill="#fbcfe8" />
+        <line x1="221.0" y1="90.5" x2="246.1" y2="76.0" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="246.1" cy="76.0" r="2.3" fill="#fbcfe8" />
+      </g>
+    </g>
+    <g id="fw-3">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-3">
+        <line x1="224.8" y1="110.8" x2="224.8" y2="132.8" stroke="#a7f3d0" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="224.8" cy="110.8" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="224.8" cy="110.8" r="31.5" fill="none" stroke="#a7f3d0" stroke-width="1.6" stroke-dasharray="4 6" class="ring-3" />
+      <!-- Explosión de chispas -->
+      <g class="burst-3" filter="url(#fwGlow)">
+        <circle cx="224.8" cy="110.8" r="5.6" fill="#a7f3d0" opacity="0.9" />
+        <line x1="232.9" y1="110.8" x2="261.9" y2="110.8" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="261.9" cy="110.8" r="2.3" fill="#a7f3d0" />
+        <line x1="231.9" y1="114.8" x2="256.9" y2="129.3" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="256.9" cy="129.3" r="2.3" fill="#a7f3d0" />
+        <line x1="228.9" y1="117.8" x2="243.3" y2="142.9" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="243.3" cy="142.9" r="2.3" fill="#a7f3d0" />
+        <line x1="224.8" y1="118.9" x2="224.8" y2="147.8" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="224.8" cy="147.8" r="2.3" fill="#a7f3d0" />
+        <line x1="220.7" y1="117.8" x2="206.3" y2="142.9" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="206.3" cy="142.9" r="2.3" fill="#a7f3d0" />
+        <line x1="217.7" y1="114.8" x2="192.7" y2="129.3" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="192.7" cy="129.3" r="2.3" fill="#a7f3d0" />
+        <line x1="216.6" y1="110.8" x2="187.7" y2="110.8" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="187.7" cy="110.8" r="2.3" fill="#a7f3d0" />
+        <line x1="217.7" y1="106.7" x2="192.7" y2="92.2" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="192.7" cy="92.2" r="2.3" fill="#a7f3d0" />
+        <line x1="220.7" y1="103.7" x2="206.3" y2="78.7" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="206.3" cy="78.7" r="2.3" fill="#a7f3d0" />
+        <line x1="224.8" y1="102.6" x2="224.8" y2="73.7" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="224.8" cy="73.7" r="2.3" fill="#a7f3d0" />
+        <line x1="228.9" y1="103.7" x2="243.3" y2="78.7" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="243.3" cy="78.7" r="2.3" fill="#a7f3d0" />
+        <line x1="231.9" y1="106.7" x2="256.9" y2="92.2" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="256.9" cy="92.2" r="2.3" fill="#a7f3d0" />
+      </g>
+    </g>
+    <g id="fw-4">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-4">
+        <line x1="367.0" y1="115.6" x2="367.0" y2="137.6" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="367.0" cy="115.6" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="367.0" cy="115.6" r="24.5" fill="none" stroke="#e9d5ff" stroke-width="1.6" stroke-dasharray="4 6" class="ring-4" />
+      <!-- Explosión de chispas -->
+      <g class="burst-4" filter="url(#fwGlow)">
+        <circle cx="367.0" cy="115.6" r="4.8" fill="#e9d5ff" opacity="0.9" />
+        <line x1="373.3" y1="115.6" x2="395.8" y2="115.6" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="395.8" cy="115.6" r="2.3" fill="#e9d5ff" />
+        <line x1="372.1" y1="119.3" x2="390.3" y2="132.5" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="390.3" cy="132.5" r="2.3" fill="#e9d5ff" />
+        <line x1="368.9" y1="121.6" x2="375.9" y2="143.0" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="375.9" cy="143.0" r="2.3" fill="#e9d5ff" />
+        <line x1="365.0" y1="121.6" x2="358.1" y2="143.0" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="358.1" cy="143.0" r="2.3" fill="#e9d5ff" />
+        <line x1="361.9" y1="119.3" x2="343.7" y2="132.5" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="343.7" cy="132.5" r="2.3" fill="#e9d5ff" />
+        <line x1="360.7" y1="115.6" x2="338.2" y2="115.6" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="338.2" cy="115.6" r="2.3" fill="#e9d5ff" />
+        <line x1="361.9" y1="111.9" x2="343.7" y2="98.7" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="343.7" cy="98.7" r="2.3" fill="#e9d5ff" />
+        <line x1="365.0" y1="109.6" x2="358.1" y2="88.2" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="358.1" cy="88.2" r="2.3" fill="#e9d5ff" />
+        <line x1="368.9" y1="109.6" x2="375.9" y2="88.2" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="375.9" cy="88.2" r="2.3" fill="#e9d5ff" />
+        <line x1="372.1" y1="111.9" x2="390.3" y2="98.7" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="390.3" cy="98.7" r="2.3" fill="#e9d5ff" />
+      </g>
+    </g>
+    <g id="fw-5">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-5">
+        <line x1="562.9" y1="73.0" x2="562.9" y2="95.0" stroke="#fed7aa" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="562.9" cy="73.0" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="562.9" cy="73.0" r="43.3" fill="none" stroke="#fed7aa" stroke-width="1.6" stroke-dasharray="4 6" class="ring-5" />
+      <!-- Explosión de chispas -->
+      <g class="burst-5" filter="url(#fwGlow)">
+        <circle cx="562.9" cy="73.0" r="6.9" fill="#fed7aa" opacity="0.9" />
+        <line x1="574.1" y1="73.0" x2="613.8" y2="73.0" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="613.8" cy="73.0" r="2.3" fill="#fed7aa" />
+        <circle cx="592.4" cy="73.0" r="1.6" fill="#ea580c" />
+        <line x1="573.1" y1="77.6" x2="609.4" y2="93.7" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="609.4" cy="93.7" r="2.3" fill="#fed7aa" />
+        <line x1="570.4" y1="81.4" x2="596.9" y2="110.9" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="596.9" cy="110.9" r="2.3" fill="#fed7aa" />
+        <circle cx="582.6" cy="95.0" r="1.6" fill="#ea580c" />
+        <line x1="566.3" y1="83.7" x2="578.6" y2="121.5" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="578.6" cy="121.5" r="2.3" fill="#fed7aa" />
+        <line x1="561.7" y1="84.2" x2="557.5" y2="123.7" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="557.5" cy="123.7" r="2.3" fill="#fed7aa" />
+        <circle cx="559.8" cy="102.4" r="1.6" fill="#ea580c" />
+        <line x1="557.3" y1="82.7" x2="537.4" y2="117.1" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="537.4" cy="117.1" r="2.3" fill="#fed7aa" />
+        <line x1="553.8" y1="79.6" x2="521.7" y2="103.0" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="521.7" cy="103.0" r="2.3" fill="#fed7aa" />
+        <circle cx="539.0" cy="90.4" r="1.6" fill="#ea580c" />
+        <line x1="551.9" y1="75.4" x2="513.0" y2="83.6" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="513.0" cy="83.6" r="2.3" fill="#fed7aa" />
+        <line x1="551.9" y1="70.7" x2="513.0" y2="62.4" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="513.0" cy="62.4" r="2.3" fill="#fed7aa" />
+        <circle cx="534.0" cy="66.9" r="1.6" fill="#ea580c" />
+        <line x1="553.8" y1="66.4" x2="521.7" y2="43.1" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="521.7" cy="43.1" r="2.3" fill="#fed7aa" />
+        <line x1="557.3" y1="63.3" x2="537.4" y2="28.9" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="537.4" cy="28.9" r="2.3" fill="#fed7aa" />
+        <circle cx="548.1" cy="47.5" r="1.6" fill="#ea580c" />
+        <line x1="561.7" y1="61.9" x2="557.5" y2="22.4" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="557.5" cy="22.4" r="2.3" fill="#fed7aa" />
+        <line x1="566.3" y1="62.4" x2="578.6" y2="24.6" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="578.6" cy="24.6" r="2.3" fill="#fed7aa" />
+        <circle cx="572.0" cy="44.9" r="1.6" fill="#ea580c" />
+        <line x1="570.4" y1="64.7" x2="596.9" y2="35.2" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="596.9" cy="35.2" r="2.3" fill="#fed7aa" />
+        <line x1="573.1" y1="68.5" x2="609.4" y2="52.3" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="609.4" cy="52.3" r="2.3" fill="#fed7aa" />
+        <circle cx="589.8" cy="61.0" r="1.6" fill="#ea580c" />
+      </g>
+    </g>
+    <g id="fw-6">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-6">
+        <line x1="573.7" y1="93.5" x2="573.7" y2="115.5" stroke="#fef08a" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="573.7" cy="93.5" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="573.7" cy="93.5" r="40.9" fill="none" stroke="#fef08a" stroke-width="1.6" stroke-dasharray="4 6" class="ring-6" />
+      <!-- Explosión de chispas -->
+      <g class="burst-6" filter="url(#fwGlow)">
+        <circle cx="573.7" cy="93.5" r="6.7" fill="#fef08a" opacity="0.9" />
+        <line x1="584.3" y1="93.5" x2="621.8" y2="93.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="621.8" cy="93.5" r="2.3" fill="#fef08a" />
+        <circle cx="601.6" cy="93.5" r="1.6" fill="#f97316" />
+        <line x1="583.2" y1="98.1" x2="617.1" y2="114.4" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="617.1" cy="114.4" r="2.3" fill="#fef08a" />
+        <line x1="580.3" y1="101.8" x2="603.7" y2="131.2" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="603.7" cy="131.2" r="2.3" fill="#fef08a" />
+        <circle cx="591.1" cy="115.4" r="1.6" fill="#f97316" />
+        <line x1="576.1" y1="103.9" x2="584.4" y2="140.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="584.4" cy="140.5" r="2.3" fill="#fef08a" />
+        <line x1="571.3" y1="103.9" x2="563.0" y2="140.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="563.0" cy="140.5" r="2.3" fill="#fef08a" />
+        <circle cx="567.5" cy="120.8" r="1.6" fill="#f97316" />
+        <line x1="567.1" y1="101.8" x2="543.7" y2="131.2" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="543.7" cy="131.2" r="2.3" fill="#fef08a" />
+        <line x1="564.1" y1="98.1" x2="530.3" y2="114.4" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="530.3" cy="114.4" r="2.3" fill="#fef08a" />
+        <circle cx="548.5" cy="105.7" r="1.6" fill="#f97316" />
+        <line x1="563.1" y1="93.5" x2="525.5" y2="93.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="525.5" cy="93.5" r="2.3" fill="#fef08a" />
+        <line x1="564.1" y1="88.9" x2="530.3" y2="72.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="530.3" cy="72.6" r="2.3" fill="#fef08a" />
+        <circle cx="548.5" cy="81.4" r="1.6" fill="#f97316" />
+        <line x1="567.1" y1="85.3" x2="543.7" y2="55.9" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="543.7" cy="55.9" r="2.3" fill="#fef08a" />
+        <line x1="571.3" y1="83.2" x2="563.0" y2="46.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="563.0" cy="46.6" r="2.3" fill="#fef08a" />
+        <circle cx="567.5" cy="66.3" r="1.6" fill="#f97316" />
+        <line x1="576.1" y1="83.2" x2="584.4" y2="46.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="584.4" cy="46.6" r="2.3" fill="#fef08a" />
+        <line x1="580.3" y1="85.3" x2="603.7" y2="55.9" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="603.7" cy="55.9" r="2.3" fill="#fef08a" />
+        <circle cx="591.1" cy="71.7" r="1.6" fill="#f97316" />
+        <line x1="583.2" y1="88.9" x2="617.1" y2="72.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="617.1" cy="72.6" r="2.3" fill="#fef08a" />
+      </g>
+    </g>
+    <g id="fw-7">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-7">
+        <line x1="608.5" y1="68.2" x2="608.5" y2="90.2" stroke="#bae6fd" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="608.5" cy="68.2" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="608.5" cy="68.2" r="50.3" fill="none" stroke="#bae6fd" stroke-width="1.6" stroke-dasharray="4 6" class="ring-7" />
+      <!-- Explosión de chispas -->
+      <g class="burst-7" filter="url(#fwGlow)">
+        <circle cx="608.5" cy="68.2" r="7.7" fill="#bae6fd" opacity="0.9" />
+        <line x1="621.6" y1="68.2" x2="667.8" y2="68.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="667.8" cy="68.2" r="2.3" fill="#bae6fd" />
+        <circle cx="642.9" cy="68.2" r="1.6" fill="#0284c7" />
+        <line x1="620.7" y1="72.9" x2="663.8" y2="89.6" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="663.8" cy="89.6" r="2.3" fill="#bae6fd" />
+        <line x1="618.2" y1="77.0" x2="652.3" y2="108.1" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="652.3" cy="108.1" r="2.3" fill="#bae6fd" />
+        <circle cx="633.9" cy="91.4" r="1.6" fill="#0284c7" />
+        <line x1="614.3" y1="79.9" x2="634.9" y2="121.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="634.9" cy="121.2" r="2.3" fill="#bae6fd" />
+        <line x1="609.7" y1="81.2" x2="614.0" y2="127.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="614.0" cy="127.2" r="2.3" fill="#bae6fd" />
+        <circle cx="611.7" cy="102.4" r="1.6" fill="#0284c7" />
+        <line x1="605.0" y1="80.7" x2="592.3" y2="125.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="592.3" cy="125.2" r="2.3" fill="#bae6fd" />
+        <line x1="600.7" y1="78.6" x2="572.8" y2="115.5" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="572.8" cy="115.5" r="2.3" fill="#bae6fd" />
+        <circle cx="587.8" cy="95.6" r="1.6" fill="#0284c7" />
+        <line x1="597.5" y1="75.1" x2="558.2" y2="99.4" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="558.2" cy="99.4" r="2.3" fill="#bae6fd" />
+        <line x1="595.7" y1="70.6" x2="550.3" y2="79.1" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="550.3" cy="79.1" r="2.3" fill="#bae6fd" />
+        <circle cx="574.8" cy="74.5" r="1.6" fill="#0284c7" />
+        <line x1="595.7" y1="65.8" x2="550.3" y2="57.3" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="550.3" cy="57.3" r="2.3" fill="#bae6fd" />
+        <line x1="597.5" y1="61.3" x2="558.2" y2="37.0" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="558.2" cy="37.0" r="2.3" fill="#bae6fd" />
+        <circle cx="579.3" cy="50.1" r="1.6" fill="#0284c7" />
+        <line x1="600.7" y1="57.8" x2="572.8" y2="20.9" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="572.8" cy="20.9" r="2.3" fill="#bae6fd" />
+        <line x1="605.0" y1="55.7" x2="592.3" y2="11.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="592.3" cy="11.2" r="2.3" fill="#bae6fd" />
+        <circle cx="599.1" cy="35.2" r="1.6" fill="#0284c7" />
+        <line x1="609.7" y1="55.2" x2="614.0" y2="9.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="614.0" cy="9.2" r="2.3" fill="#bae6fd" />
+        <line x1="614.3" y1="56.5" x2="634.9" y2="15.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="634.9" cy="15.2" r="2.3" fill="#bae6fd" />
+        <circle cx="623.8" cy="37.5" r="1.6" fill="#0284c7" />
+        <line x1="618.2" y1="59.4" x2="652.3" y2="28.3" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="652.3" cy="28.3" r="2.3" fill="#bae6fd" />
+        <line x1="620.7" y1="63.5" x2="663.8" y2="46.8" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="663.8" cy="46.8" r="2.3" fill="#bae6fd" />
+        <circle cx="640.6" cy="55.8" r="1.6" fill="#0284c7" />
+      </g>
+    </g>
+    <g id="fw-8">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-8">
+        <line x1="643.4" y1="73.0" x2="643.4" y2="95.0" stroke="#fbcfe8" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="643.4" cy="73.0" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="643.4" cy="73.0" r="43.3" fill="none" stroke="#fbcfe8" stroke-width="1.6" stroke-dasharray="4 6" class="ring-8" />
+      <!-- Explosión de chispas -->
+      <g class="burst-8" filter="url(#fwGlow)">
+        <circle cx="643.4" cy="73.0" r="6.9" fill="#fbcfe8" opacity="0.9" />
+        <line x1="654.6" y1="73.0" x2="694.3" y2="73.0" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="694.3" cy="73.0" r="2.3" fill="#fbcfe8" />
+        <circle cx="672.9" cy="73.0" r="1.6" fill="#e11d48" />
+        <line x1="653.6" y1="77.6" x2="689.9" y2="93.7" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="689.9" cy="93.7" r="2.3" fill="#fbcfe8" />
+        <line x1="650.9" y1="81.4" x2="677.4" y2="110.9" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="677.4" cy="110.9" r="2.3" fill="#fbcfe8" />
+        <circle cx="663.1" cy="95.0" r="1.6" fill="#e11d48" />
+        <line x1="646.8" y1="83.7" x2="659.1" y2="121.5" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="659.1" cy="121.5" r="2.3" fill="#fbcfe8" />
+        <line x1="642.2" y1="84.2" x2="638.0" y2="123.7" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="638.0" cy="123.7" r="2.3" fill="#fbcfe8" />
+        <circle cx="640.3" cy="102.4" r="1.6" fill="#e11d48" />
+        <line x1="637.8" y1="82.7" x2="617.9" y2="117.1" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="617.9" cy="117.1" r="2.3" fill="#fbcfe8" />
+        <line x1="634.3" y1="79.6" x2="602.2" y2="103.0" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="602.2" cy="103.0" r="2.3" fill="#fbcfe8" />
+        <circle cx="619.5" cy="90.4" r="1.6" fill="#e11d48" />
+        <line x1="632.4" y1="75.4" x2="593.6" y2="83.6" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="593.6" cy="83.6" r="2.3" fill="#fbcfe8" />
+        <line x1="632.4" y1="70.7" x2="593.6" y2="62.4" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="593.6" cy="62.4" r="2.3" fill="#fbcfe8" />
+        <circle cx="614.5" cy="66.9" r="1.6" fill="#e11d48" />
+        <line x1="634.3" y1="66.4" x2="602.2" y2="43.1" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="602.2" cy="43.1" r="2.3" fill="#fbcfe8" />
+        <line x1="637.8" y1="63.3" x2="617.9" y2="28.9" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="617.9" cy="28.9" r="2.3" fill="#fbcfe8" />
+        <circle cx="628.6" cy="47.5" r="1.6" fill="#e11d48" />
+        <line x1="642.2" y1="61.9" x2="638.0" y2="22.4" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="638.0" cy="22.4" r="2.3" fill="#fbcfe8" />
+        <line x1="646.8" y1="62.4" x2="659.1" y2="24.6" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="659.1" cy="24.6" r="2.3" fill="#fbcfe8" />
+        <circle cx="652.5" cy="44.9" r="1.6" fill="#e11d48" />
+        <line x1="650.9" y1="64.7" x2="677.4" y2="35.2" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="677.4" cy="35.2" r="2.3" fill="#fbcfe8" />
+        <line x1="653.6" y1="68.5" x2="689.9" y2="52.3" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="689.9" cy="52.3" r="2.3" fill="#fbcfe8" />
+        <circle cx="670.4" cy="61.0" r="1.6" fill="#e11d48" />
+      </g>
+    </g>
+    <g id="fw-9">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-9">
+        <line x1="654.2" y1="93.5" x2="654.2" y2="115.5" stroke="#a7f3d0" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="654.2" cy="93.5" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="654.2" cy="93.5" r="40.9" fill="none" stroke="#a7f3d0" stroke-width="1.6" stroke-dasharray="4 6" class="ring-9" />
+      <!-- Explosión de chispas -->
+      <g class="burst-9" filter="url(#fwGlow)">
+        <circle cx="654.2" cy="93.5" r="6.7" fill="#a7f3d0" opacity="0.9" />
+        <line x1="664.8" y1="93.5" x2="702.4" y2="93.5" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="702.4" cy="93.5" r="2.3" fill="#a7f3d0" />
+        <circle cx="682.1" cy="93.5" r="1.6" fill="#10b981" />
+        <line x1="663.8" y1="98.1" x2="697.6" y2="114.4" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="697.6" cy="114.4" r="2.3" fill="#a7f3d0" />
+        <line x1="660.8" y1="101.8" x2="684.2" y2="131.2" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="684.2" cy="131.2" r="2.3" fill="#a7f3d0" />
+        <circle cx="671.6" cy="115.4" r="1.6" fill="#10b981" />
+        <line x1="656.6" y1="103.9" x2="664.9" y2="140.5" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="664.9" cy="140.5" r="2.3" fill="#a7f3d0" />
+        <line x1="651.9" y1="103.9" x2="643.5" y2="140.5" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="643.5" cy="140.5" r="2.3" fill="#a7f3d0" />
+        <circle cx="648.0" cy="120.8" r="1.6" fill="#10b981" />
+        <line x1="647.6" y1="101.8" x2="624.2" y2="131.2" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="624.2" cy="131.2" r="2.3" fill="#a7f3d0" />
+        <line x1="644.7" y1="98.1" x2="610.8" y2="114.4" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="610.8" cy="114.4" r="2.3" fill="#a7f3d0" />
+        <circle cx="629.0" cy="105.7" r="1.6" fill="#10b981" />
+        <line x1="643.6" y1="93.5" x2="606.1" y2="93.5" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="606.1" cy="93.5" r="2.3" fill="#a7f3d0" />
+        <line x1="644.7" y1="88.9" x2="610.8" y2="72.6" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="610.8" cy="72.6" r="2.3" fill="#a7f3d0" />
+        <circle cx="629.0" cy="81.4" r="1.6" fill="#10b981" />
+        <line x1="647.6" y1="85.3" x2="624.2" y2="55.9" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="624.2" cy="55.9" r="2.3" fill="#a7f3d0" />
+        <line x1="651.9" y1="83.2" x2="643.5" y2="46.6" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="643.5" cy="46.6" r="2.3" fill="#a7f3d0" />
+        <circle cx="648.0" cy="66.3" r="1.6" fill="#10b981" />
+        <line x1="656.6" y1="83.2" x2="664.9" y2="46.6" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="664.9" cy="46.6" r="2.3" fill="#a7f3d0" />
+        <line x1="660.8" y1="85.3" x2="684.2" y2="55.9" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="684.2" cy="55.9" r="2.3" fill="#a7f3d0" />
+        <circle cx="671.6" cy="71.7" r="1.6" fill="#10b981" />
+        <line x1="663.8" y1="88.9" x2="697.6" y2="72.6" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="697.6" cy="72.6" r="2.3" fill="#a7f3d0" />
+      </g>
+    </g>
+    <g id="fw-10">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-10">
+        <line x1="689.0" y1="63.9" x2="689.0" y2="85.9" stroke="#e9d5ff" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="689.0" cy="63.9" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="689.0" cy="63.9" r="52.7" fill="none" stroke="#e9d5ff" stroke-width="1.6" stroke-dasharray="4 6" class="ring-10" />
+      <!-- Explosión de chispas -->
+      <g class="burst-10" filter="url(#fwGlow)">
+        <circle cx="689.0" cy="63.9" r="8.0" fill="#e9d5ff" opacity="0.9" />
+        <line x1="702.7" y1="63.9" x2="751.0" y2="63.9" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="751.0" cy="63.9" r="2.3" fill="#e9d5ff" />
+        <circle cx="725.0" cy="63.9" r="1.6" fill="#7c3aed" />
+        <line x1="701.9" y1="68.6" x2="747.3" y2="85.1" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="747.3" cy="85.1" r="2.3" fill="#e9d5ff" />
+        <line x1="699.5" y1="72.7" x2="736.5" y2="103.8" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="736.5" cy="103.8" r="2.3" fill="#e9d5ff" />
+        <circle cx="716.6" cy="87.0" r="1.6" fill="#7c3aed" />
+        <line x1="695.9" y1="75.7" x2="720.0" y2="117.6" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="720.0" cy="117.6" r="2.3" fill="#e9d5ff" />
+        <line x1="691.4" y1="77.3" x2="699.8" y2="125.0" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="699.8" cy="125.0" r="2.3" fill="#e9d5ff" />
+        <circle cx="695.3" cy="99.3" r="1.6" fill="#7c3aed" />
+        <line x1="686.7" y1="77.3" x2="678.3" y2="125.0" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="678.3" cy="125.0" r="2.3" fill="#e9d5ff" />
+        <line x1="682.2" y1="75.7" x2="658.0" y2="117.6" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="658.0" cy="117.6" r="2.3" fill="#e9d5ff" />
+        <circle cx="671.1" cy="95.0" r="1.6" fill="#7c3aed" />
+        <line x1="678.6" y1="72.7" x2="641.6" y2="103.8" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="641.6" cy="103.8" r="2.3" fill="#e9d5ff" />
+        <line x1="676.2" y1="68.6" x2="630.8" y2="85.1" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="630.8" cy="85.1" r="2.3" fill="#e9d5ff" />
+        <circle cx="655.3" cy="76.2" r="1.6" fill="#7c3aed" />
+        <line x1="675.4" y1="63.9" x2="627.0" y2="63.9" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="627.0" cy="63.9" r="2.3" fill="#e9d5ff" />
+        <line x1="676.2" y1="59.2" x2="630.8" y2="42.7" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="630.8" cy="42.7" r="2.3" fill="#e9d5ff" />
+        <circle cx="655.3" cy="51.6" r="1.6" fill="#7c3aed" />
+        <line x1="678.6" y1="55.1" x2="641.6" y2="24.0" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="641.6" cy="24.0" r="2.3" fill="#e9d5ff" />
+        <line x1="682.2" y1="52.1" x2="658.0" y2="10.2" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="658.0" cy="10.2" r="2.3" fill="#e9d5ff" />
+        <circle cx="671.1" cy="32.8" r="1.6" fill="#7c3aed" />
+        <line x1="686.7" y1="50.5" x2="678.3" y2="2.8" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="678.3" cy="2.8" r="2.3" fill="#e9d5ff" />
+        <line x1="691.4" y1="50.5" x2="699.8" y2="2.8" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="699.8" cy="2.8" r="2.3" fill="#e9d5ff" />
+        <circle cx="695.3" cy="28.5" r="1.6" fill="#7c3aed" />
+        <line x1="695.9" y1="52.1" x2="720.0" y2="10.2" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="720.0" cy="10.2" r="2.3" fill="#e9d5ff" />
+        <line x1="699.5" y1="55.1" x2="736.5" y2="24.0" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="736.5" cy="24.0" r="2.3" fill="#e9d5ff" />
+        <circle cx="716.6" cy="40.8" r="1.6" fill="#7c3aed" />
+        <line x1="701.9" y1="59.2" x2="747.3" y2="42.7" stroke="#c084fc" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="747.3" cy="42.7" r="2.3" fill="#e9d5ff" />
+      </g>
+    </g>
+    <g id="fw-11">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-11">
+        <line x1="723.9" y1="86.0" x2="723.9" y2="108.0" stroke="#fed7aa" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="723.9" cy="86.0" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="723.9" cy="86.0" r="36.2" fill="none" stroke="#fed7aa" stroke-width="1.6" stroke-dasharray="4 6" class="ring-11" />
+      <!-- Explosión de chispas -->
+      <g class="burst-11" filter="url(#fwGlow)">
+        <circle cx="723.9" cy="86.0" r="6.1" fill="#fed7aa" opacity="0.9" />
+        <line x1="733.3" y1="86.0" x2="766.5" y2="86.0" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="766.5" cy="86.0" r="2.3" fill="#fed7aa" />
+        <circle cx="748.6" cy="86.0" r="1.6" fill="#ea580c" />
+        <line x1="732.2" y1="90.3" x2="761.6" y2="105.8" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="761.6" cy="105.8" r="2.3" fill="#fed7aa" />
+        <line x1="729.2" y1="93.7" x2="748.1" y2="121.0" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="748.1" cy="121.0" r="2.3" fill="#fed7aa" />
+        <circle cx="737.9" cy="106.3" r="1.6" fill="#ea580c" />
+        <line x1="725.0" y1="95.3" x2="729.0" y2="128.3" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="729.0" cy="128.3" r="2.3" fill="#fed7aa" />
+        <line x1="720.6" y1="94.7" x2="708.8" y2="125.8" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="708.8" cy="125.8" r="2.3" fill="#fed7aa" />
+        <circle cx="715.1" cy="109.1" r="1.6" fill="#ea580c" />
+        <line x1="716.9" y1="92.2" x2="692.0" y2="114.2" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="692.0" cy="114.2" r="2.3" fill="#fed7aa" />
+        <line x1="714.8" y1="88.2" x2="682.5" y2="96.2" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="682.5" cy="96.2" r="2.3" fill="#fed7aa" />
+        <circle cx="699.9" cy="91.9" r="1.6" fill="#ea580c" />
+        <line x1="714.8" y1="83.7" x2="682.5" y2="75.8" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="682.5" cy="75.8" r="2.3" fill="#fed7aa" />
+        <line x1="716.9" y1="79.7" x2="692.0" y2="57.7" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="692.0" cy="57.7" r="2.3" fill="#fed7aa" />
+        <circle cx="705.4" cy="69.6" r="1.6" fill="#ea580c" />
+        <line x1="720.6" y1="77.2" x2="708.8" y2="46.1" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="708.8" cy="46.1" r="2.3" fill="#fed7aa" />
+        <line x1="725.0" y1="76.6" x2="729.0" y2="43.6" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="729.0" cy="43.6" r="2.3" fill="#fed7aa" />
+        <circle cx="726.9" cy="61.4" r="1.6" fill="#ea580c" />
+        <line x1="729.2" y1="78.2" x2="748.1" y2="50.9" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="748.1" cy="50.9" r="2.3" fill="#fed7aa" />
+        <line x1="732.2" y1="81.6" x2="761.6" y2="66.1" stroke="#fb923c" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="761.6" cy="66.1" r="2.3" fill="#fed7aa" />
+        <circle cx="745.8" cy="74.5" r="1.6" fill="#ea580c" />
+      </g>
+    </g>
+    <g id="fw-12">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-12">
+        <line x1="734.7" y1="84.9" x2="734.7" y2="106.9" stroke="#fef08a" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="734.7" cy="84.9" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="734.7" cy="84.9" r="45.6" fill="none" stroke="#fef08a" stroke-width="1.6" stroke-dasharray="4 6" class="ring-12" />
+      <!-- Explosión de chispas -->
+      <g class="burst-12" filter="url(#fwGlow)">
+        <circle cx="734.7" cy="84.9" r="7.2" fill="#fef08a" opacity="0.9" />
+        <line x1="746.5" y1="84.9" x2="788.4" y2="84.9" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="788.4" cy="84.9" r="2.3" fill="#fef08a" />
+        <circle cx="765.9" cy="84.9" r="1.6" fill="#f97316" />
+        <line x1="745.6" y1="89.4" x2="784.3" y2="105.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="784.3" cy="105.5" r="2.3" fill="#fef08a" />
+        <line x1="743.1" y1="93.3" x2="772.7" y2="122.9" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="772.7" cy="122.9" r="2.3" fill="#fef08a" />
+        <circle cx="756.7" cy="106.9" r="1.6" fill="#f97316" />
+        <line x1="739.2" y1="95.8" x2="755.3" y2="134.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="755.3" cy="134.5" r="2.3" fill="#fef08a" />
+        <line x1="734.7" y1="96.7" x2="734.7" y2="138.6" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="734.7" cy="138.6" r="2.3" fill="#fef08a" />
+        <circle cx="734.7" cy="116.1" r="1.6" fill="#f97316" />
+        <line x1="730.2" y1="95.8" x2="714.2" y2="134.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="714.2" cy="134.5" r="2.3" fill="#fef08a" />
+        <line x1="726.4" y1="93.3" x2="696.8" y2="122.9" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="696.8" cy="122.9" r="2.3" fill="#fef08a" />
+        <circle cx="712.7" cy="106.9" r="1.6" fill="#f97316" />
+        <line x1="723.8" y1="89.4" x2="685.1" y2="105.5" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="685.1" cy="105.5" r="2.3" fill="#fef08a" />
+        <line x1="722.9" y1="84.9" x2="681.0" y2="84.9" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="681.0" cy="84.9" r="2.3" fill="#fef08a" />
+        <circle cx="703.6" cy="84.9" r="1.6" fill="#f97316" />
+        <line x1="723.8" y1="80.4" x2="685.1" y2="64.4" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="685.1" cy="64.4" r="2.3" fill="#fef08a" />
+        <line x1="726.4" y1="76.6" x2="696.8" y2="47.0" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="696.8" cy="47.0" r="2.3" fill="#fef08a" />
+        <circle cx="712.7" cy="62.9" r="1.6" fill="#f97316" />
+        <line x1="730.2" y1="74.0" x2="714.2" y2="35.3" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="714.2" cy="35.3" r="2.3" fill="#fef08a" />
+        <line x1="734.7" y1="73.1" x2="734.7" y2="31.2" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="734.7" cy="31.2" r="2.3" fill="#fef08a" />
+        <circle cx="734.7" cy="53.8" r="1.6" fill="#f97316" />
+        <line x1="739.2" y1="74.0" x2="755.3" y2="35.3" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="755.3" cy="35.3" r="2.3" fill="#fef08a" />
+        <line x1="743.1" y1="76.6" x2="772.7" y2="47.0" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="772.7" cy="47.0" r="2.3" fill="#fef08a" />
+        <circle cx="756.7" cy="62.9" r="1.6" fill="#f97316" />
+        <line x1="745.6" y1="80.4" x2="784.3" y2="64.4" stroke="#fbbf24" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="784.3" cy="64.4" r="2.3" fill="#fef08a" />
+      </g>
+    </g>
+    <g id="fw-13">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-13">
+        <line x1="769.6" y1="107.0" x2="769.6" y2="129.0" stroke="#bae6fd" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="769.6" cy="107.0" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="769.6" cy="107.0" r="29.2" fill="none" stroke="#bae6fd" stroke-width="1.6" stroke-dasharray="4 6" class="ring-13" />
+      <!-- Explosión de chispas -->
+      <g class="burst-13" filter="url(#fwGlow)">
+        <circle cx="769.6" cy="107.0" r="5.3" fill="#bae6fd" opacity="0.9" />
+        <line x1="777.1" y1="107.0" x2="803.9" y2="107.0" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="803.9" cy="107.0" r="2.3" fill="#bae6fd" />
+        <line x1="775.9" y1="111.1" x2="798.4" y2="125.5" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="798.4" cy="125.5" r="2.3" fill="#bae6fd" />
+        <line x1="772.7" y1="113.8" x2="783.8" y2="138.2" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="783.8" cy="138.2" r="2.3" fill="#bae6fd" />
+        <line x1="768.5" y1="114.4" x2="764.7" y2="140.9" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="764.7" cy="140.9" r="2.3" fill="#bae6fd" />
+        <line x1="764.6" y1="112.7" x2="747.1" y2="132.9" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="747.1" cy="132.9" r="2.3" fill="#bae6fd" />
+        <line x1="762.3" y1="109.1" x2="736.6" y2="116.6" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="736.6" cy="116.6" r="2.3" fill="#bae6fd" />
+        <line x1="762.3" y1="104.9" x2="736.6" y2="97.3" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="736.6" cy="97.3" r="2.3" fill="#bae6fd" />
+        <line x1="764.6" y1="101.3" x2="747.1" y2="81.0" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="747.1" cy="81.0" r="2.3" fill="#bae6fd" />
+        <line x1="768.5" y1="99.5" x2="764.7" y2="73.0" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="764.7" cy="73.0" r="2.3" fill="#bae6fd" />
+        <line x1="772.7" y1="100.1" x2="783.8" y2="75.8" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="783.8" cy="75.8" r="2.3" fill="#bae6fd" />
+        <line x1="775.9" y1="102.9" x2="798.4" y2="88.4" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="798.4" cy="88.4" r="2.3" fill="#bae6fd" />
+      </g>
+    </g>
+    <g id="fw-14">
+      <!-- Cohete subiendo desde el commit -->
+      <g class="rocket-14">
+        <line x1="842.0" y1="98.9" x2="842.0" y2="120.9" stroke="#fbcfe8" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+        <circle cx="842.0" cy="98.9" r="2.6" fill="#ffffff" />
+      </g>
+      <!-- Onda expansiva luminosa -->
+      <circle cx="842.0" cy="98.9" r="29.2" fill="none" stroke="#fbcfe8" stroke-width="1.6" stroke-dasharray="4 6" class="ring-14" />
+      <!-- Explosión de chispas -->
+      <g class="burst-14" filter="url(#fwGlow)">
+        <circle cx="842.0" cy="98.9" r="5.3" fill="#fbcfe8" opacity="0.9" />
+        <line x1="849.5" y1="98.9" x2="876.3" y2="98.9" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="876.3" cy="98.9" r="2.3" fill="#fbcfe8" />
+        <line x1="848.3" y1="103.0" x2="870.9" y2="117.4" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="870.9" cy="117.4" r="2.3" fill="#fbcfe8" />
+        <line x1="845.1" y1="105.7" x2="856.3" y2="130.1" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="856.3" cy="130.1" r="2.3" fill="#fbcfe8" />
+        <line x1="840.9" y1="106.3" x2="837.1" y2="132.8" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="837.1" cy="132.8" r="2.3" fill="#fbcfe8" />
+        <line x1="837.1" y1="104.6" x2="819.5" y2="124.8" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="819.5" cy="124.8" r="2.3" fill="#fbcfe8" />
+        <line x1="834.8" y1="101.0" x2="809.1" y2="108.5" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="809.1" cy="108.5" r="2.3" fill="#fbcfe8" />
+        <line x1="834.8" y1="96.8" x2="809.1" y2="89.2" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="809.1" cy="89.2" r="2.3" fill="#fbcfe8" />
+        <line x1="837.1" y1="93.2" x2="819.5" y2="72.9" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="819.5" cy="72.9" r="2.3" fill="#fbcfe8" />
+        <line x1="840.9" y1="91.4" x2="837.1" y2="64.9" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="837.1" cy="64.9" r="2.3" fill="#fbcfe8" />
+        <line x1="845.1" y1="92.0" x2="856.3" y2="67.7" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="856.3" cy="67.7" r="2.3" fill="#fbcfe8" />
+        <line x1="848.3" y1="94.8" x2="870.9" y2="80.3" stroke="#f472b6" stroke-width="2.0" stroke-linecap="round" />
+        <circle cx="870.9" cy="80.3" r="2.3" fill="#fbcfe8" />
+      </g>
+    </g>
+    </g>
+
+    <!-- HUD superior -->
+    <rect x="16" y="12" width="320" height="25" rx="7" fill="#0f172a" fill-opacity="0.86" stroke="#334155" stroke-width="1" />
+    <circle cx="30" cy="24.5" r="4" fill="#fbbf24" />
+    <text x="42" y="28.5" class="hud-title">AÑO NUEVO 2027 // marxcuadros24-png</text>
+
+    <rect x="684" y="12" width="200" height="25" rx="7" fill="#0f172a" fill-opacity="0.86" stroke="#334155" stroke-width="1" />
+    <text x="698" y="28.5" class="hud-sub">381 COMMITS • FUEGOS</text>
+
+    <!-- Base ampliada de commits reales (desde Junio, escalada a todo el ancho) -->
+    <rect x="18" y="172.5" width="864" height="131.5" rx="10" fill="#090f1d" fill-opacity="0.82" stroke="#1e293b" stroke-width="1" />
+    <g id="commit-grid">
+    <rect x="34.0" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="34.0" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="34.0" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="34.0" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="34.0" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="34.0" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="34.0" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="60.8" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="60.8" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="60.8" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="60.8" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="60.8" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="60.8" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="60.8" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="87.7" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="87.7" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="87.7" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="87.7" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 0.00s;" />
+    <rect x="87.7" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="87.7" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="87.7" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="114.5" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="114.5" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="114.5" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="114.5" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 0.48s;" />
+    <rect x="114.5" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="114.5" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="114.5" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="141.4" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="141.4" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="141.4" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="141.4" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="141.4" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="141.4" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="141.4" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="168.2" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="168.2" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="168.2" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="168.2" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="168.2" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="168.2" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="168.2" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="195.0" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="195.0" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 0.96s;" />
+    <rect x="195.0" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 0.96s;" />
+    <rect x="195.0" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 0.96s;" />
+    <rect x="195.0" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="195.0" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="195.0" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="221.9" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="221.9" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 1.44s;" />
+    <rect x="221.9" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 1.44s;" />
+    <rect x="221.9" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 1.44s;" />
+    <rect x="221.9" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="221.9" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="221.9" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="248.7" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="248.7" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="248.7" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="248.7" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="248.7" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="248.7" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="248.7" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="275.5" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="275.5" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="275.5" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="275.5" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="275.5" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="275.5" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="275.5" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="302.4" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="302.4" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="302.4" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="302.4" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="302.4" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="302.4" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="302.4" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="329.2" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="329.2" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="329.2" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="329.2" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="329.2" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="329.2" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="329.2" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="356.1" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="356.1" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="356.1" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="356.1" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="356.1" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="356.1" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 1.92s;" />
+    <rect x="356.1" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="382.9" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="382.9" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="382.9" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="382.9" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="382.9" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="382.9" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="382.9" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="409.7" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="409.7" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="409.7" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="409.7" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="409.7" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="409.7" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="409.7" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="436.6" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="436.6" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="436.6" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="436.6" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="436.6" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="436.6" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="436.6" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="463.4" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="463.4" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="463.4" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="463.4" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="463.4" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="463.4" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="463.4" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="490.3" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="490.3" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="490.3" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="490.3" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="490.3" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="490.3" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="490.3" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="517.1" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="517.1" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="517.1" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="517.1" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="517.1" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="517.1" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="517.1" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="543.9" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="543.9" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#39d353" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 2.40s;" />
+    <rect x="543.9" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 2.40s;" />
+    <rect x="543.9" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="543.9" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="543.9" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 2.40s;" />
+    <rect x="543.9" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#26a641" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 2.40s;" />
+    <rect x="570.8" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 2.88s;" />
+    <rect x="570.8" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 2.88s;" />
+    <rect x="570.8" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 2.88s;" />
+    <rect x="570.8" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="570.8" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 2.88s;" />
+    <rect x="570.8" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 2.88s;" />
+    <rect x="570.8" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 2.88s;" />
+    <rect x="597.6" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 3.36s;" />
+    <rect x="597.6" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 3.36s;" />
+    <rect x="597.6" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 3.36s;" />
+    <rect x="597.6" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 3.36s;" />
+    <rect x="597.6" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 3.36s;" />
+    <rect x="597.6" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 3.36s;" />
+    <rect x="597.6" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#26a641" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 3.36s;" />
+    <rect x="624.5" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 3.84s;" />
+    <rect x="624.5" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 3.84s;" />
+    <rect x="624.5" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 3.84s;" />
+    <rect x="624.5" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 3.84s;" />
+    <rect x="624.5" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#39d353" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 3.84s;" />
+    <rect x="624.5" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 3.84s;" />
+    <rect x="624.5" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="651.3" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="651.3" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="651.3" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 4.32s;" />
+    <rect x="651.3" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="651.3" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 4.32s;" />
+    <rect x="651.3" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 4.32s;" />
+    <rect x="651.3" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#26a641" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 4.32s;" />
+    <rect x="678.1" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 4.80s;" />
+    <rect x="678.1" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#39d353" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 4.80s;" />
+    <rect x="678.1" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#39d353" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 4.80s;" />
+    <rect x="678.1" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 4.80s;" />
+    <rect x="678.1" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#26a641" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 4.80s;" />
+    <rect x="678.1" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="678.1" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="705.0" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="705.0" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="705.0" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="705.0" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#39d353" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 5.28s;" />
+    <rect x="705.0" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 5.28s;" />
+    <rect x="705.0" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 6.25s; animation-delay: 5.28s;" />
+    <rect x="705.0" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="731.8" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="731.8" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="731.8" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#39d353" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 1.16s;" />
+    <rect x="731.8" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 1.16s;" />
+    <rect x="731.8" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#39d353" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 1.16s;" />
+    <rect x="731.8" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 4.60s; animation-delay: 1.16s;" />
+    <rect x="731.8" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="758.6" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 1.09s;" />
+    <rect x="758.6" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 1.09s;" />
+    <rect x="758.6" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.15s; animation-delay: 1.09s;" />
+    <rect x="758.6" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="758.6" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="758.6" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="758.6" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="785.5" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="785.5" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="785.5" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="785.5" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="785.5" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="785.5" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="785.5" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="812.3" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="812.3" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="812.3" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="812.3" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="812.3" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="812.3" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="812.3" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="839.2" y="182.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="839.2" y="199.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="839.2" y="215.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="839.2" y="232.0" width="21.8" height="12.5" rx="3.2" fill="#006d32" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 1.02s;" />
+    <rect x="839.2" y="248.5" width="21.8" height="12.5" rx="3.2" fill="#0e4429" class="commit-ignite" style="animation-duration: 5.70s; animation-delay: 1.02s;" />
+    <rect x="839.2" y="265.0" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    <rect x="839.2" y="281.5" width="21.8" height="12.5" rx="3.2" fill="#161b22" class="commit-empty"  />
+    </g>
+
+    <!-- Pie informativo -->
+    <text x="26" y="312" class="hud-muted">CADA SEMANA DE COMMITS DETONA FUEGOS ARTIFICIALES EN EL CIELO</text>
+    <text x="676" y="312" class="hud-muted">SHOW DE COMMITS • AÑO NUEVO 2027</text>
+  </g>
+</svg>

@@ -113,11 +113,11 @@
 
 <br />
 
-<!-- JUEGO ANIMADO: MOTO SALTANDO POR MIS COMMITS -->
-<h2>Moto Commits</h2>
+<!-- FUEGOS ARTIFICIALES DE AÑO NUEVO CON MIS COMMITS -->
+<h2>Fuegos Artificiales de Commits</h2>
 
 <p>
-  <img width="100%" src="./moto-commits.svg" alt="Moto saltando por mis commits" />
+  <img width="100%" src="./fireworks-commits.svg" alt="Fuegos artificiales de Año Nuevo con mis commits" />
 </p>
 
 <!-- FOOTER GRÁFICO -->
